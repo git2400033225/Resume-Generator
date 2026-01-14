@@ -1,0 +1,88 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f2f2;
+    color: #333;
+}
+
+/* LANDING */
+.landing {
+    height: 100vh;
+    background: #2f3e46;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.landing button {
+    padding: 12px 28px;
+    background: #cad2c5;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* FORM */
+.form {
+    max-width: 700px;
+    margin: auto;
+    padding: 30px;
+    background: #fff;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 8px 0;
+    padding: 10px;
+}
+
+/* RESUME */
+.resume {
+    width: 210mm;
+    background: white;
+    margin: 20px auto;
+    padding: 30px;
+}
+
+.header {
+    display: flex;
+    border-bottom: 2px solid #555;
+    padding-bottom: 15px;
+}
+
+.header img {
+    width: 120px;
+    height: 120px;
+    margin-right: 20px;
+    border-radius: 50%;
+}
+
+h2 {
+    border-bottom: 1px solid #aaa;
+    margin-top: 25px;
+}
+
+.download-bar {
+    text-align: center;
+    padding: 10px;
+}
+
+.page-break {
+    page-break-before: always;
+}
+
+.single-page {
+    font-size: 12px;
+}
+
+.hidden {
+    display: none;
+}
+
+@media print {
+    .download-bar {
+        display: none;
+    }
+}

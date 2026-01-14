@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Resume Builder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- LANDING -->
+<section id="landing" class="landing">
+    <h1>Create Your Resume</h1>
+    <p>A clean and professional resume builder</p>
+    <button onclick="goToForm()">Get Started</button>
+</section>
+
+<!-- FORM -->
+<section id="formSection" class="form hidden">
+
+<h2>Personal Details</h2>
+<input type="file" accept="image/*" onchange="loadPhoto(event)">
+<input type="text" id="name" placeholder="Full Name">
+<input type="text" id="phone" placeholder="Mobile Number">
+<input type="email" id="email" placeholder="Email Address">
+<input type="text" id="linkedin" placeholder="LinkedIn Profile URL">
+<input type="text" id="github" placeholder="GitHub Profile URL">
+
+<h2>Career Objective</h2>
+<textarea id="objective" placeholder="Write your career objective"></textarea>
+
+<h2>Education</h2>
+
+<h3>College / University</h3>
+<input type="text" id="collegeName" placeholder="College / University Name">
+<input type="text" id="collegeAddress" placeholder="Address">
+<input type="text" id="collegeCgpa" placeholder="CGPA">
+<input type="text" id="collegeYear" placeholder="Year">
+
+<h3>Intermediate / Diploma</h3>
+<input type="text" id="interName" placeholder="College Name">
+<input type="text" id="interAddress" placeholder="College Address">
+<input type="text" id="interCgpa" placeholder="CGPA / Percentage">
+<input type="text" id="interYear" placeholder="Year of Passing">
+
+<h3>School (Class 10)</h3>
+<input type="text" id="schoolName" placeholder="School Name">
+<input type="text" id="schoolAddress" placeholder="School Address">
+<input type="text" id="schoolCgpa" placeholder="CGPA / Percentage">
+<input type="text" id="schoolYear" placeholder="Year of Passing">
+
+<h2>Skills</h2>
+<textarea id="skills" placeholder="Technical Skills (comma separated)"></textarea>
+<textarea id="softSkills" placeholder="Soft Skills (comma separated)"></textarea>
+
+<h2>Other Details</h2>
+<textarea id="projects" placeholder="Projects"></textarea>
+<textarea id="certifications" placeholder="Certifications"></textarea>
+<textarea id="activities" placeholder="Activities & Leadership"></textarea>
+
+<button onclick="generateResume()">Generate Resume</button>
+</section>
+
+<!-- RESUME -->
+<section id="resumeSection" class="hidden">
+
+<div class="download-bar">
+    <select id="mode">
+        <option value="single">Single Page</option>
+        <option value="two">Two Pages</option>
+        <option value="auto">Auto</option>
+    </select>
+    <button onclick="downloadPDF()">Download</button>
+</div>
+
+<div class="resume" id="resume">
+
+<div class="header">
+    <img id="rPhoto">
+    <div>
+        <h1 id="rName"></h1>
+        <p id="rContact"></p>
+        <p id="rLinks"></p>
+    </div>
+</div>
+
+<section>
+<h2>Career Objective</h2>
+<p id="rObjective"></p>
+</section>
+
+<section>
+<h2>Education</h2>
+<p id="rCollege"></p>
+<p id="rInter"></p>
+<p id="rSchool"></p>
+</section>
+
+<section>
+<h2>Technical Skills</h2>
+<ul id="rSkills"></ul>
+</section>
+
+<section>
+<h2>Soft Skills</h2>
+<ul id="rSoftSkills"></ul>
+</section>
+
+<div id="breakPoint"></div>
+
+<section>
+<h2>Projects</h2>
+<p id="rProjects"></p>
+</section>
+
+<section>
+<h2>Certifications</h2>
+<p id="rCertifications"></p>
+</section>
+
+<section>
+<h2>Activities</h2>
+<p id="rActivities"></p>
+</section>
+
+</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
